@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">ManagementStokObat_194</string>
+
+    <string name="back">Kembali</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="loading">Memuat...</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="attention">Perhatian!</string>
+    <string name="required_field">Field wajib diisi</string>
+
+    <string name="register_title">Register</string>
+    <string name="nama">Masukan Nama Lengkap</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Login</string>
+    <string name="data_tidak_lengkap">Semua data harus diisi</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+    <string name="register_subtitle">Silakan daftar untuk melanjutkan</string>
+    <string name="btn_register">Daftar</string>
+    <string name="register">Lets Get Started</string>
+
+    <string name="login_title">LOGIN</string>
+    <string name="username">Masukan Username</string>
+    <string name="password">Masukan Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_success">Login berhasil</string>
+    <string name="login_failed">Username atau password salah</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="menu_obat">Data Obat</string>
+    <string name="menu_kategori">Kategori Obat</string>
+    <string name="menu_transaksi">Transaksi Stok</string>
+    <string name="menu_riwayat">Riwayat Transaksi</string>
+    <string name="logout">Logout</string>
+    <string name="menu">Menu Utama Aplikasi Kami</string>
+
+    <string name="title_obat">Data Obat</string>
+    <string name="tambah_obat">Tambah Obat</string>
+    <string name="edit_obat">Edit Obat</string>
+    <string name="detail_obat">Detail Obat</string>
+    <string name="nama_obat">Nama Obat*</string>
+    <string name="kategori_obat">Kategori Obat*</string>
+    <string name="satuan_obat">Satuan*</string>
+    <string name="stok_obat">Stok*</string>
+    <string name="tgl_kadaluarsa">Tanggal Kadaluarsa</string>
+    <string name="deskripsi_obat">Deskripsi Obat</string>
+    <string name="search_obat">Cari obat...</string>
+
+    <string name="title_kategori">Kategori Obat</string>
+    <string name="tambah_kategori">Tambah Kategori</string>
+    <string name="edit_kategori">Edit Kategori</string>
+    <string name="nama_kategori">Nama Kategori*</string>
+    <string name="deskripsi_kategori">Deskripsi Kategori</string>
+    <string name="no_description">Tidak ada deskripsi</string>
+
+    <string name="title_transaksi">Transaksi Stok</string>
+    <string name="tambah_transaksi">Tambah Transaksi</string>
+    <string name="transaksi_masuk">Obat Masuk</string>
+    <string name="transaksi_keluar">Obat Keluar</string>
+    <string name="jumlah">Jumlah*</string>
+    <string name="keterangan">Keterangan</string>
+    <string name="btn_simpan">Simpan</string>
+
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="filter">Filter</string>
+    <string name="filter_tanggal">Filter Tanggal</string>
+    <string name="filter_jenis">Filter Jenis</string>
+    <string name="filter_obat">Filter Obat</string>
+    <string name="edit_transaksi">Edit Transaksi</string>
+
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+    <string name="confirm_delete">Apakah yakin akan menghapus data ini?</string>
+
+    <string name="empty_obat">
+        Tidak ada data obat. Tap + untuk menambah obat.
+    </string>
+    <string name="empty_kategori">
+        Tidak ada kategori obat.
+    </string>
+    <string name="empty_transaksi">
+        Tidak ada transaksi stok.
+    </string>
+</resources>
